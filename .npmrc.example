@@ -1,0 +1,8 @@
+# Copie para .npmrc e exporte seu PAT:
+# export NODE_AUTH_TOKEN=ghp_xxxx   (Linux/Mac)
+# $env:NODE_AUTH_TOKEN="ghp_xxxx"   (PowerShell)
+#
+# Permissões do token: read:packages, write:packages, repo (se privado)
+
+@projectzero:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}

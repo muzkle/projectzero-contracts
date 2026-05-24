@@ -1,14 +1,20 @@
 # @projectzero/contracts
 
-Shared DTOs, events, enums and error codes for ProjectZero microservices.
+Pacote **privado** compartilhado (DTOs, eventos, enums) para os microserviços ProjectZero.
 
-## Usage
+## Instalação (consumidores)
+
+Requer PAT com `read:packages`:
 
 ```bash
-npm install @projectzero/contracts
-# or local: "file:../projectzero-contracts"
+export NODE_AUTH_TOKEN=ghp_xxxx
+npm install @projectzero/contracts@0.1.0
 ```
 
-## Versioning
+## Publicação
 
-Breaking changes require a major version bump. All services pin contract versions in `package.json`.
+Veja [PUBLISHING.md](./PUBLISHING.md).
+
+## Versionamento
+
+Semver estrito. Breaking change = major bump em todos os serviços.
