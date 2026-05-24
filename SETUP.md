@@ -23,11 +23,16 @@ A Action **Publish** publica `@muzkle/contracts` em https://github.com/muzkle?ta
 
 No pacote → **Package settings** → **Manage Actions access** → adicione os repos `muzkle/projectzero-*`.
 
-## 4. Secret `NODE_AUTH_TOKEN`
+## 4. Secret `NODE_AUTH_TOKEN` no environment **Production**
 
 Em **cada** microserviço (identity, gateway, catalog, collection, integration, payment):
 
-Settings → Secrets → Actions → `NODE_AUTH_TOKEN` = seu PAT
+Settings → **Environments** → **Production** → Environment secrets
+
+- Name: `NODE_AUTH_TOKEN`
+- Value: seu PAT (`ghp_...`)
+
+O CI usa `environment: Production`. Se seu environment tiver outro nome, renomeie para **Production** ou edite `.github/workflows/ci.yml`.
 
 ## 5. Atualizar lockfiles (após publicar)
 
