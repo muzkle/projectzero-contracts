@@ -49,7 +49,12 @@ Repita nos outros 5 serviços NestJS.
 
 ## 6. Railway
 
-- Variável + build arg: `NODE_AUTH_TOKEN` = mesmo PAT
+Veja guia completo: [docs/RAILWAY-DEPLOY.md](../docs/RAILWAY-DEPLOY.md) (no monorepo local) ou seção Railway abaixo.
+
+- Variável + build arg: **`NODE_AUTH_TOKEN`** = PAT com `read:packages`
+- **`PORT`** fixo por serviço (3000–3005)
+- **`JWT_SECRET`** e **`INTERNAL_SERVICE_KEY`** iguais em gateway + backends
+- Criar 5 databases no Postgres Railway antes do deploy
 
 ## Desenvolvimento local (monorepo)
 
