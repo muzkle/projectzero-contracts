@@ -4,5 +4,5 @@
 #
 # Permissões do token: read:packages, write:packages, repo (se privado)
 
-@projectzero:registry=https://npm.pkg.github.com
+@muzkle:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}

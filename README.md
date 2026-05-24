@@ -1,4 +1,4 @@
-# @projectzero/contracts
+# @muzkle/contracts
 
 Pacote **privado** compartilhado (DTOs, eventos, enums) para os microserviços ProjectZero.
 
@@ -8,7 +8,7 @@ Requer PAT com `read:packages`:
 
 ```bash
 export NODE_AUTH_TOKEN=ghp_xxxx
-npm install @projectzero/contracts@0.1.0
+npm install @muzkle/contracts@0.1.0
 ```
 
 ## Publicação

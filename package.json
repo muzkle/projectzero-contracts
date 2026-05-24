@@ -1,5 +1,5 @@
 {
-  "name": "@projectzero/contracts",
+  "name": "@muzkle/contracts",
   "version": "0.1.0",
   "description": "Shared DTOs, events and enums for ProjectZero microservices",
   "main": "dist/index.js",
@@ -7,7 +7,7 @@
   "files": ["dist"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/projectzero/projectzero-contracts.git"
+    "url": "git+https://github.com/muzkle/projectzero-contracts.git"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
