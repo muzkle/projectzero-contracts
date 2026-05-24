@@ -1,0 +1,15 @@
+{
+  "name": "@projectzero/contracts",
+  "version": "0.1.0",
+  "description": "Shared DTOs, events and enums for ProjectZero microservices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
